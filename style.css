@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #f5f7fa; /* Professional light gray */
+  color: #333;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: #ffffff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav h2 {
+  color: #2563eb; /* Professional Blue */
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #2563eb;
+}
+
+/* Home Section */
+.home {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f5f7fa;
+}
+
+.home-text h1 {
+  font-size: 48px;
+}
+
+.home-text span {
+  color: #2563eb;
+}
+
+.home-text h3 {
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+.home button {
+  padding: 10px 25px;
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.home button:hover {
+  background: #1d4ed8;
+}
+
+/* Sections */
+section {
+  padding: 60px 10%;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #2563eb;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* Cards */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* Resume */
+#resume {
+  text-align: center;
+}
+
+#resume button {
+  padding: 12px 30px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#resume button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Contact */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.contact button {
+  background: #2563eb;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background: #1d4ed8;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #2563eb;
+  color: #ffffff;
+  margin-top: 40px;
+}
